@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stara Pazova</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+    <script src="https://kit.fontawesome.com" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+
+    <div class="navbar">
+        <a href="index.html" >Početna</a>
+        <a href="destinacije.html">Destinacije</a>
+        <a href="galerija.html" class="active">Galerija</a>
+        <a href="privreda.html">Lokalna privreda</a>
+        <a href="kontakt.html">Kontakt</a>
+
+       
+        <div class="social-icons">
+          <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://twitter.com/#" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+
+    </div>
+
+    <div class="carousel" id="myCarousel">
+      <div class="carousel-container">
+          <div class="carousel-slide">
+              <div class="carousel-senka">
+                  <div class="carousel-text-box carousel-text-box-centered">
+                      <div class="carousel-text carousel-text-center">
+                          <h1>Stara Pazova</h1><br>
+                          <p>Upoznajte staru pazovu iz drugačijeg ugla kroz njenu tradiciju, običaje i ljude koji
+                              čine jedan grad posebnim.</p>
+                      </div>
+                  </div>
+              </div>
+              <img src="img/carousel1.jpg" alt="Bazeni Poseidon">
+          </div>
+          <div class="carousel-slide">
+              <div class="carousel-senka">
+                  <div class="carousel-text-box carousel-text-box-centered">
+                      <div class="carousel-text carousel-text-center">
+                          <h1>Stara Pazova</h1><br>
+                          <p>Upoznajte staru pazovu iz drugačijeg ugla kroz njenu tradiciju, običaje i ljude koji
+                              čine jedan grad posebnim.</p>
+                      </div>
+                  </div>
+              </div>
+              <img src="img/carousel2.jpg" alt="Polje">
+          </div>
+          <div class="carousel-slide">
+              <div class="carousel-senka">
+                  <div class="carousel-text-box carousel-text-box-centered">
+                      <div class="carousel-text carousel-text-center">
+                          <h1>Stara Pazova</h1><br>
+                          <p>Upoznajte staru pazovu iz drugačijeg ugla kroz njenu tradiciju, običaje i ljude koji
+                              čine jedan grad posebnim.</p>
+                      </div>
+                  </div>
+              </div>
+              <img src="img/carousel3.jpg" alt="Železnička stanica">
+          </div>
+          <div class="carousel-slide">
+              <div class="carousel-senka">
+                  <div class="carousel-text-box carousel-text-box-centered">
+                      <div class="carousel-text carousel-text-center">
+                          <h1>Stara Pazova</h1><br>
+                          <p>Upoznajte staru pazovu iz drugačijeg ugla kroz njenu tradiciju, običaje i ljude koji
+                              čine jedan grad posebnim.</p>
+                      </div>
+                  </div>
+              </div>
+              <img src="img/carousel4.jpg" alt="Dunav">
+          </div>
+          <div class="carousel-slide">
+              <div class="carousel-senka">
+                  <div class="carousel-text-box carousel-text-box-centered">
+                      <div class="carousel-text carousel-text-center">
+                          <h1>Stara Pazova</h1><br>
+                          <p>Upoznajte staru pazovu iz drugačijeg ugla kroz njenu tradiciju, običaje i ljude koji
+                              čine jedan grad posebnim.</p>
+                      </div>
+                  </div>
+              </div>
+              <img src="img/carousel5.jpg" alt="Kuća fudbala">
+          </div>
+      </div>
+      <button class="carousel-prev" onclick="prevSlide()">&#10094;</button>
+      <button class="carousel-next" onclick="nextSlide()">&#10095;</button>
+  </div>
+
+
+	<h1 class="naslovi">Galerija</h1>
+  <div class="horizontalna-linija"></div>
+
+<div class="galerija">
+	<div class="image" onclick="openModal(); setCurrentSlide(1)">
+		<img src="img/pazova1.jpg" alt="Centar Pazove">
+	  </div>
+	  <div class="image" onclick="openModal(); setCurrentSlide(2)">
+		<img src="img/pazova2.jpg" alt="Stara slika pazova">
+	  </div>
+	  <div class="image" onclick="openModal(); setCurrentSlide(3)">
+		<img src="img/pazova3.jpg" alt="Ptičiji pogled na pazovu">
+	  </div>
+	  <div class="image" onclick="openModal(); setCurrentSlide(4)">
+		<img src="img/pazova4.jpg" alt="Stara slika pazove">
+	  </div>
+	  <div class="image" onclick="openModal(); setCurrentSlide(5)">
+		<img src="img/pazova5.jpg" alt="Crkva u maloj bosni">
+	  </div>
+	  <div class="image" onclick="openModal(); setCurrentSlide(6)">
+		<img src="img/pazova6.jpg" alt="Trg zorana djindjića">
+	  </div>
+	  <div class="image" onclick="openModal(); setCurrentSlide(7)">
+		<img src="img/pazova7.jpg" alt="Park u Pazovi">
+	  </div>
+	  <div class="image" onclick="openModal(); setCurrentSlide(8)">
+		<img src="img/pazova8.jpg" alt="Opštinska zgrada">
+	  </div>
+	  <div class="image" onclick="openModal(); setCurrentSlide(9)">
+		<img src="img/pazova9.jpg" alt="Crkva u centru Pazove">
+	  </div>
+	  <div class="image" onclick="openModal(); setCurrentSlide(10)">
+		<img src="img/pazova10.jpg" alt="Stara slika pazove">
+	  </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="myModal" class="modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <div class="modal-content">
+      <div class="mojslajd">
+        <img src="img/pazova1.jpg" alt="Image 1">
+      </div>
+      <div class="mojslajd">
+        <img src="img/pazova2.jpg" alt="Image 2">
+      </div>
+	  <div class="mojslajd">
+        <img src="img/pazova3.jpg" alt="Image 2">
+      </div>
+	  <div class="mojslajd">
+        <img src="img/pazova4.jpg" alt="Image 2">
+      </div>
+	  <div class="mojslajd">
+        <img src="img/pazova5.jpg" alt="Image 2">
+      </div>
+	  <div class="mojslajd">
+        <img src="img/pazova6.jpg" alt="Image 2">
+      </div>
+	  <div class="mojslajd">
+        <img src="img/pazova7.jpg" alt="Image 2">
+      </div>
+	  <div class="mojslajd">
+        <img src="img/pazova8.jpg" alt="Image 2">
+      </div>
+	  <div class="mojslajd">
+        <img src="img/pazova9.jpg" alt="Image 2">
+      </div>
+	  <div class="mojslajd">
+        <img src="img/pazova10.jpg" alt="Image 2">
+      </div>
+      
+
+   
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+  </div>
+
+
+
+  <footer class="footer">
+        
+    <div class="contact">
+        <h3>Kontaktirajte nas</h3>
+        <p>Email: info@starapazova.com</p>
+        <p>Telefon: 061222333</p>
+    </div>
+    <div class="socials">
+      <h3>Najposećenije stranice:</h3>
+      <ul id="popularLinksList"></ul>
+    </div>
+    <div class="icons">
+        &nbsp;&nbsp;&nbsp; <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://twitter.com/#" target="_blank"><i class="fab fa-twitter"></i></a>
+    </div>
+    <div class="linija"></div>
+<div class="copyright">
+<p>© 2024 Predrag Nenić - Stara Pazova, Sva prava zadržana.</p>
+</div>
+</footer>
+
+</body>
+
+</html>

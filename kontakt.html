@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stara Pazova</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+    <script src="https://kit.fontawesome.com" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+
+    <div class="navbar">
+        <a href="index.html" >Početna</a>
+        <a href="destinacije.html">Destinacije</a>
+        <a href="galerija.html">Galerija</a>
+        <a href="privreda.html">Lokalna privreda</a>
+        <a href="kontakt.html" class="active">Kontakt</a>
+
+   
+        <div class="social-icons">
+            <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://twitter.com/#" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+
+    </div>
+<body>
+    <header>
+        <h1 class="naslovi">Контакт</h1>
+        <div class="horizontalna-linija"></div>
+    </header>
+
+    <div class="prozor">
+        <form action="#" method="post" name="MojaForma">
+            <input type="text" name="first_name" id="ime" placeholder="Ime" autofocus required> <br><br>
+            <input type="text" name="last_name" id="prezime" placeholder="Prezime" required> <br><br> 
+            <input type="email" id="email" name="email" placeholder="Email" required> 
+            <span id="er-mail" class="error"></span><br><br>
+            <input type="password" id="password" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{6,}" placeholder="Lozinka: Min 6 karaktera, jedno veliko slovo i broj" required>
+            <span id="er-lozinka" class="error"></span><br><br>
+            <input type="password" id="password2" placeholder="Potvrdite lozinku" required>
+            <span id="potvrda" class="error"></span><br> <br>
+            <button type="submit" onclick="return slanje()">Posalji</button> 
+        </form>
+    </div>
+
+   
+
+    <div>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d45138.60171185395!2d20.132665537404996!3d45.00131971283332!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475a584413360907%3A0x1d34abfd6e072d9d!2sStara%20Pazova!5e0!3m2!1sen!2srs!4v1706957732670!5m2!1sen!2srs" class="mapa centriranje-sl" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <footer class="footer">
+        
+        <div class="contact">
+            <h3>Kontaktirajte nas</h3>
+            <p>Email: info@starapazova.com</p>
+            <p>Telefon: 061222333</p>
+        </div>
+        <div class="socials">
+            <h3>Najposećenije stranice:</h3>
+            <ul id="popularLinksList"></ul>
+        </div>
+        <div class="icons">
+            &nbsp;&nbsp;&nbsp; <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://twitter.com/#" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+        <div class="linija"></div>
+<div class="copyright">
+    <p>© 2024 Predrag Nenić - Stara Pazova, Sva prava zadržana.</p>
+</div>
+</footer>
+
+</body>
+
+</html>
+
